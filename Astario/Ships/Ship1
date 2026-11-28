@@ -1,0 +1,339 @@
+SpaceGlace Mk. I
+201000000
+
+cabin ferrium -1 -1 -3 FFB700FF
+ inv
+  cable.electric 3
+  motor
+  medical_equipment 2
+  pipe.fluid
+  ice_aqua 4
+  ferrium 34
+  core_drill_shaft
+ tnk internal
+  oxygen 0.266
+  carbon_dioxide 0.704
+cable.electric -2 0 -3
+ data
+  cd.cfg XyZz
+cable.electric -2 -1 -3
+ data
+  cd.cfg YZ
+spotlight ferrium -2 0 -2 0079FFFF
+ data
+  switchable.on f
+spectroscope -2 -1 -2 0079FFFF
+drill ferrium 1 -1 0 FFB700FF
+cable.electric 1 0 0
+ data
+  cd.cfg Xy
+cable.electric 2 0 0
+ data
+  cd.cfg xz
+cable.electric 2 0 -1
+ data
+  cd.cfg Zz
+cable.electric 2 0 -2
+ data
+  cd.cfg Zz
+cable.electric 2 0 -3
+ data
+  cd.cfg xZ
+filter_carbon -2 1 -3 12 0079FFFF
+ tnk output
+  carbon_dioxide 0.001
+slope ferrium 1 0 1 11 FFB700FF
+slope ferrium 0 -1 1 20 FFB700FF
+slope ferrium -1 -1 0 20 FFB700FF
+cube ferrium 0 -1 0 20 7C5000FF
+corner ferrium 0 0 1 19 FFB700FF
+corner ferrium -1 0 0 19 FFB700FF
+inv_corner ferrium 0 0 0 19 FFB700FF
+corner ferrium 1 -2 0 10 FFB700FF
+corner ferrium 1 -2 -1 6 7C5000FF
+conduit_logistic_basic 2 -1 0
+ data
+  pipe.cfg xzz
+conduit_logistic_basic 2 -1 -1
+ data
+  pipe.cfg Zzz
+solar_panel -1 1 -6 16 FFB700FF
+metal_former -1 -1 -5 4 7C5000FF
+cargo_container_small ferrium -1 -1 -7 7 7C5000FF
+ inv
+  aluminum 55
+  ferrium 38
+  filter_carbon
+  cable.electric 2
+  conduit_logistic_basic
+  alumite
+  ferrite
+tank_tiny ferrium 2 1 -3 10 0079FFFF
+ tnk contents
+  oxygen 3.16
+  carbon_dioxide 1.46
+scaffold 1 -1 -7 10
+generator_mono 0 1 -8 4 FFB700FF
+cable.electric -1 1 -7
+ data
+  cd.cfg Xxz
+battery -2 0 -5 4
+ data
+  charge 0.9998968
+cable.electric -2 0 -6
+ data
+  cd.cfg yZz
+cable.electric -2 0 -7
+ data
+  cd.cfg Zz
+vent ferrium -2 1 -5 3 0079FFFF
+vent ferrium 2 1 -5 0079FFFF
+corner ferrium -1 -2 0 2 FFB700FF
+corner ferrium -1 -2 -1 14 7C5000FF
+thruster_mono ferrium 0 -2 -1 5 888888FF
+ data
+  thrust_limit
+thruster_mono ferrium -1 -2 -2 8 888888FF
+ data
+  thrust_limit 0.7526596
+thruster_mono ferrium 1 -2 -2 14 888888FF
+ data
+  thrust_limit 0.75
+pipe.fluid 0 -2 -2
+ data
+  cd.cfg XxZz
+pipe.fluid 0 -2 -3
+ data
+  cd.cfg Zz
+pipe.fluid 0 -2 -4
+ data
+  cd.cfg XxZz
+pipe.fluid 0 -2 -8
+ data
+  cd.cfg YZ
+pipe.fluid 0 -1 -8
+ data
+  cd.cfg Yy
+pipe.fluid 0 0 -8
+ data
+  cd.cfg xyz
+pipe.fluid 0 0 -9
+ data
+  cd.cfg XxYZ
+pipe.fluid -1 0 -9
+ data
+  cd.cfg XxY
+pipe.fluid -2 0 -9
+ data
+  cd.cfg Xxz
+pipe.fluid 1 0 -9
+ data
+  cd.cfg XxYy
+pipe.fluid 2 0 -9
+ data
+  cd.cfg Xxz
+tank_small ferrium 0 -2 -7 888888FF
+ tnk contents
+  hydrogen_peroxide 20.684
+furnace -1 -1 -11 6 FFB700FF
+ tnk fluid_output_0
+  aqua 1
+cable.electric -2 -1 -10
+ data
+  cd.cfg XZ
+cable.electric -2 -1 -9
+ data
+  cd.cfg Zz
+cable.electric -2 -1 -8
+ data
+  cd.cfg Zz
+cable.electric -2 -1 -7
+ data
+  cd.cfg Zz
+cable.electric -2 -1 -6
+ data
+  cd.cfg Yz
+cable.electric -2 0 -8
+ data
+  cd.cfg YZ
+cable.electric -2 1 -8
+ data
+  cd.cfg Xy
+cable.electric -1 1 -8
+ data
+  cd.cfg xZ
+pipe.fluid 2 0 -10
+ data
+  cd.cfg Zz
+pipe.fluid -2 0 -10
+ data
+  cd.cfg Zz
+cargo_container_small ferrium -1 0 -13 FFB700FF
+ inv
+  core_drill_shaft 5
+  ice_aqua 92
+scaffold 1 1 -13
+scaffold 0 1 -14
+slope ferrium -1 -2 -3 2 FFB700FF
+slope ferrium -1 -2 -5 2 FFB700FF
+slope ferrium -1 -2 -7 2 FFB700FF
+slope ferrium 1 -2 -3 1 FFB700FF
+slope ferrium 1 -2 -5 1 FFB700FF
+slope ferrium 1 -2 -7 1 FFB700FF
+cube ferrium 0 -2 -10 10
+slope ferrium 0 -2 -11 9 7C5000FF
+slope ferrium 0 -1 -12 9 7C5000FF
+slope ferrium 0 0 -14 9 7C5000FF
+pipe.fluid 1 1 -9
+ data
+  cd.cfg Yy
+pipe.fluid 1 2 -9
+ data
+  cd.cfg yZ
+thruster_mono ferrium 0 1 -9 21 888888FF
+ data
+  thrust_limit
+thruster_mono ferrium 1 2 -8 6 888888FF
+ data
+  thrust_limit 0.5026596
+slope ferrium 1 1 -14 9 7C5000FF
+slope ferrium -1 1 -14 9 7C5000FF
+core_drill_shaft 2 -1 -11 9 7C5000FF
+scaffold 2 -1 -10 9
+cube ferrium 3 -1 -10 9 7C5000FF
+cube ferrium 3 -1 -11 9 7C5000FF
+cube ferrium 3 -1 -12 9 7C5000FF
+cube ferrium 4 -1 -11 9 7C5000FF
+cube ferrium 4 -1 -12 9 7C5000FF
+cube ferrium -3 -1 -10 9 7C5000FF
+cube ferrium -3 -1 -11 9 7C5000FF
+cube ferrium -3 -1 -12 9 7C5000FF
+cube ferrium -4 -1 -11 9 7C5000FF
+cube ferrium -4 -1 -12 9 7C5000FF
+inv_corner ferrium -4 -1 -10 13 7C5000FF
+inv_corner ferrium 4 -1 -10 21 7C5000FF
+corner ferrium 5 -1 -10 21 FFB700FF
+corner ferrium 4 -1 -9 21 7C5000FF
+corner ferrium -4 -1 -9 13 7C5000FF
+corner ferrium -5 -1 -10 13 FFB700FF
+slope ferrium -3 -1 -13 14 7C5000FF
+slope ferrium -4 -1 -13 14 7C5000FF
+slope ferrium 3 -1 -13 14 7C5000FF
+slope ferrium 4 -1 -13 14 7C5000FF
+slope ferrium 5 0 -12 3 FFB700FF
+slope ferrium 5 0 -11 3 FFB700FF
+slope ferrium -5 0 -11 FFB700FF
+slope ferrium -5 0 -12 FFB700FF
+slope ferrium -5 -1 -11 2 FFB700FF
+slope ferrium -5 -1 -12 2 FFB700FF
+slope ferrium 5 -1 -11 6 FFB700FF
+slope ferrium 5 -1 -12 6 FFB700FF
+corner ferrium -5 -1 -13 23 FFB700FF
+corner ferrium 5 -1 -13 9 FFB700FF
+antenna_basic -3 1 -7 13
+fluid_coupler -1 1 -9 19 888888FF
+scaffold 1 0 -12
+scaffold 1 0 -13
+scaffold 1 0 -8 21
+slope ferrium 2 0 -8 21
+inv_corner ferrium 3 -1 -9 21 7C5000FF
+inv_corner ferrium -3 -1 -9 13 7C5000FF
+thruster_mono ferrium 3 0 -9 15 888888FF
+ data
+  thrust_limit
+thruster_mono ferrium -3 0 -9 9 888888FF
+ data
+  thrust_limit
+pipe.fluid -1 -2 -4
+ data
+  cd.cfg Xx
+pipe.fluid -2 -2 -4
+ data
+  cd.cfg XY
+pipe.fluid -2 -1 -4
+ data
+  cd.cfg yz
+pipe.fluid -2 -1 -5
+ data
+  cd.cfg yZ
+thruster_mono ferrium -2 -2 -5 16 888888FF
+ data
+  thrust_limit
+thruster_mono ferrium 1 -1 -9 16 888888FF
+ data
+  thrust_limit 0.5026596
+pipe.fluid 2 0 -11
+ data
+  cd.cfg Zz
+pipe.fluid 2 0 -12
+ data
+  cd.cfg yZz
+pipe.fluid -2 0 -11
+ data
+  cd.cfg Zz
+pipe.fluid -2 0 -12
+ data
+  cd.cfg yZz
+pipe.fluid -2 -1 -12
+ data
+  cd.cfg Yz
+pipe.fluid 2 -1 -12
+ data
+  cd.cfg Yz
+thruster_mono ferrium 2 0 -13 888888FF
+ data
+  thrust_limit
+thruster_mono ferrium 2 -1 -13 888888FF
+ data
+  thrust_limit
+thruster_mono ferrium -2 0 -13 888888FF
+ data
+  thrust_limit
+thruster_mono ferrium -2 -1 -13 888888FF
+ data
+  thrust_limit
+pipe.fluid 1 -2 -4
+ data
+  cd.cfg Xx
+pipe.fluid 2 -2 -4
+ data
+  cd.cfg xz
+slope ferrium 2 1 -10 7C5000FF
+slope ferrium 2 1 -11 7C5000FF
+slope ferrium -2 1 -10 3 7C5000FF
+slope ferrium -2 1 -11 3 7C5000FF
+core_drill_shaft -2 -1 -11 10 7C5000FF
+slope ferrium 1 2 -10 8 7C5000FF
+pipe.fluid -1 0 -8
+ data
+  cd.cfg X
+conduit_logistic_basic 2 -1 -2
+ data
+  pipe.cfg Zzz
+pipe.fluid 2 -2 -5
+ data
+  cd.cfg YZ
+thruster_mono ferrium 2 -1 -5 22
+ data
+  thrust_limit
+conduit_logistic_basic 2 -1 -3
+ data
+  pipe.cfg Zzz
+conduit_logistic_basic 2 -1 -4
+ data
+  pipe.cfg xxZ
+conduit_logistic_basic 1 -1 -4
+ data
+  pipe.cfg Xzz
+conduit_logistic_basic 1 -1 -5
+ data
+  pipe.cfg Zzz
+conduit_logistic_basic 1 -1 -6
+ data
+  pipe.cfg YYZ
+conduit_logistic_basic 1 0 -6
+ data
+  pipe.cfg yzz
+conduit_logistic_basic 1 0 -7
+ data
+  pipe.cfg xxZ
